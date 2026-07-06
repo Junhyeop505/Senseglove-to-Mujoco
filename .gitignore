@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+build/
+install/
+log/
+logs/
+gel_mujoco_output/
+tactile_videos/
+haptic_data/
+mink/
+Taxim/
+src/rembrandt-api/
+src/rembrandt_ros/

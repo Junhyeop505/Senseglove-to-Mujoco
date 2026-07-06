@@ -1,0 +1,17 @@
+<mujoco>
+    <option timestep="0.002" gravity="0 0 -9.81"/>
+    <asset>
+        <texture name="ground" type="checker" width="64" height="64" rgb1="0.9 0.9 0.9" rgb2="0.5 0.5 0.5"/>
+        <material name="ground" texture="ground" texrepeat="1 1"/>
+        <box name="brick" size="0.10 0.05 0.03"/>
+    </asset>
+    <worldbody>
+        <geom type="plane" size="10 10 0.01" material="ground"/>
+        <body name="brick_body">
+            <joint type="free"/>
+            <geom type="box" size="0.10 0.05 0.03" material="brick"/>
+        </body>
+    </worldbody>
+    <light name="light" pos="0 0 5" dir="0 0 -1"/>
+    <camera name="cam" pos="0 0 5" lookat="0 0 0"/>
+</mujoco>

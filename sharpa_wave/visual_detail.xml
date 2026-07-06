@@ -1,0 +1,24 @@
+<mujocoinclude>
+  <light pos="0 0 5" dir="0 0 -1"/>
+  <camera name="default" pos="0 0 2" xyaxes="1 0 0 0 1 0"/>
+
+  <body name="generated_object" pos="0 0 0.05">
+    <freejoint/>
+    <geom
+      type="box"
+      size="0.10 0.05 0.03"
+      rgba="1.0 0.647 0.000 1"
+      density="1800"
+      friction="0.9 0.02 0.001"
+      material="brick_material"
+    />
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+    <geom type="box" size="0.02 0.02 0.01" rgba="0.5 0.5 0.5 1" contype="0" conaffinity="0"/>
+  </body>
+</mujocoinclude>

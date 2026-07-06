@@ -1,0 +1,60 @@
+<mujocoinclude>
+  <body name="predicted_object" pos="0.46 0.03 0.285">
+    <freejoint/>
+
+    <geom
+      name="marshmallow_core"
+      type="ellipsoid"
+      size="0.028 0.024 0.018"
+      mass="0.012"
+      contype="2"
+      conaffinity="1"
+      rgba="1 0.92 0.88 1"
+      friction="2 0.08 0.02"
+      solimp="0.75 0.92 0.02"
+      solref="0.015 0.7"
+    />
+
+    <body name="marshmallow_lobe_px" pos="0.018 0 0">
+      <joint name="marshmallow_lobe_px_slide_x" type="slide" axis="1 0 0" range="-0.016 0.016" limited="true" stiffness="0.25" damping="0.25"/>
+      <joint name="marshmallow_lobe_px_slide_y" type="slide" axis="0 1 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_px_slide_z" type="slide" axis="0 0 1" range="-0.008 0.008" limited="true" stiffness="0.20" damping="0.22"/>
+      <geom name="marshmallow_lobe_px_geom" type="ellipsoid" size="0.018 0.020 0.016" mass="0.004" contype="2" conaffinity="1" rgba="1 0.84 0.88 1" friction="0.9 0.08 0.02" solimp="0.75 0.92 0.02" solref="0.02 0.9"/>
+    </body>
+
+    <body name="marshmallow_lobe_nx" pos="-0.018 0 0">
+      <joint name="marshmallow_lobe_nx_slide_x" type="slide" axis="1 0 0" range="-0.016 0.016" limited="true" stiffness="0.25" damping="0.25"/>
+      <joint name="marshmallow_lobe_nx_slide_y" type="slide" axis="0 1 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_nx_slide_z" type="slide" axis="0 0 1" range="-0.008 0.008" limited="true" stiffness="0.20" damping="0.22"/>
+      <geom name="marshmallow_lobe_nx_geom" type="ellipsoid" size="0.018 0.020 0.016" mass="0.004" contype="2" conaffinity="1" rgba="0.86 0.94 1 1" friction="0.9 0.08 0.02" solimp="0.75 0.92 0.02" solref="0.02 0.9"/>
+    </body>
+
+    <body name="marshmallow_lobe_py" pos="0 0.016 0">
+      <joint name="marshmallow_lobe_py_slide_x" type="slide" axis="1 0 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_py_slide_y" type="slide" axis="0 1 0" range="-0.016 0.016" limited="true" stiffness="0.25" damping="0.25"/>
+      <joint name="marshmallow_lobe_py_slide_z" type="slide" axis="0 0 1" range="-0.008 0.008" limited="true" stiffness="0.20" damping="0.22"/>
+      <geom name="marshmallow_lobe_py_geom" type="ellipsoid" size="0.020 0.017 0.016" mass="0.004" contype="2" conaffinity="1" rgba="1 0.96 0.65 1" friction="0.9 0.08 0.02" solimp="0.75 0.92 0.02" solref="0.02 0.9"/>
+    </body>
+
+    <body name="marshmallow_lobe_ny" pos="0 -0.016 0">
+      <joint name="marshmallow_lobe_ny_slide_x" type="slide" axis="1 0 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_ny_slide_y" type="slide" axis="0 1 0" range="-0.016 0.016" limited="true" stiffness="0.25" damping="0.25"/>
+      <joint name="marshmallow_lobe_ny_slide_z" type="slide" axis="0 0 1" range="-0.008 0.008" limited="true" stiffness="0.20" damping="0.22"/>
+      <geom name="marshmallow_lobe_ny_geom" type="ellipsoid" size="0.020 0.017 0.016" mass="0.004" contype="2" conaffinity="1" rgba="1 1 1 1" friction="0.9 0.08 0.02" solimp="0.75 0.92 0.02" solref="0.02 0.9"/>
+    </body>
+
+    <body name="marshmallow_lobe_top" pos="0 0 0.012">
+      <joint name="marshmallow_lobe_top_slide_x" type="slide" axis="1 0 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_top_slide_y" type="slide" axis="0 1 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_top_slide_z" type="slide" axis="0 0 1" range="-0.012 0.012" limited="true" stiffness="0.25" damping="0.25"/>
+      <geom name="marshmallow_lobe_top_geom" type="ellipsoid" size="0.020 0.020 0.012" mass="0.003" contype="2" conaffinity="1" rgba="1 0.84 0.88 1" friction="0.9 0.08 0.02" solimp="0.75 0.92 0.02" solref="0.02 0.9"/>
+    </body>
+
+    <body name="marshmallow_lobe_bottom" pos="0 0 -0.012">
+      <joint name="marshmallow_lobe_bottom_slide_x" type="slide" axis="1 0 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_bottom_slide_y" type="slide" axis="0 1 0" range="-0.010 0.010" limited="true" stiffness="0.20" damping="0.22"/>
+      <joint name="marshmallow_lobe_bottom_slide_z" type="slide" axis="0 0 1" range="-0.012 0.012" limited="true" stiffness="0.25" damping="0.25"/>
+      <geom name="marshmallow_lobe_bottom_geom" type="ellipsoid" size="0.020 0.020 0.012" mass="0.003" contype="2" conaffinity="1" rgba="0.86 0.94 1 1" friction="0.9 0.08 0.02" solimp="0.75 0.92 0.02" solref="0.02 0.9"/>
+    </body>
+  </body>
+</mujocoinclude>

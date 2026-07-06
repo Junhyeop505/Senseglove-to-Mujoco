@@ -1,0 +1,18 @@
+<root>
+  <body name="soft_cube" pos="0.460 0.030 0.238">
+    <freejoint/>
+
+    <geom
+      name="soft_cube_geom"
+      type="box"
+      size="0.010 0.010 0.010"
+      mass="0.7"
+      rgba="0.2 0.6 0.9 1"
+      contype="1"
+      conaffinity="1"
+      friction="3.0 0.01 0.001"
+      solref="0.01 1"
+      solimp="0.1 0.5 0.001"
+    />
+  </body>
+</root>
